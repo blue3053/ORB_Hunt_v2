@@ -1,0 +1,7 @@
+allowlist_type,value,source,match_type,notes
+asn,15169,Google,exact,Major cloud/search provider
+asn,16509,Amazon,exact,AWS cloud provider infrastructure
+asn,24940,Hetzner,exact,Cloud hosting provider
+ip,8.8.8.8,Google Public DNS,exact,Known public service
+domain,censys-scanner.com,Censys,exact,Security research scanner domain
+asn,16276,OVH,exact,Cloud infrastructure hosting

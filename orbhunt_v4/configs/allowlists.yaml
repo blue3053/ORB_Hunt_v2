@@ -1,0 +1,23 @@
+# configs/allowlists.yaml
+
+allowlist_config:
+  registry_path: "data_registry/allowlists.csv"
+  local_allowlists_dir: "data/raw/allowlists/"
+  
+  # Default allowlisted IP ranges or ASNs that are hardcoded or loaded if registry is missing
+  default_asns:
+    - 15169  # Google
+    - 16509  # Amazon AWS
+    - 24940  # Hetzner
+    - 16276  # OVH
+    - 8075   # Microsoft
+    - 13335  # Cloudflare
+    - 20940  # Akamai
+  default_ips:
+    - "8.8.8.8"
+    - "8.8.4.4"
+    - "1.1.1.1"
+  default_user_agents_or_banners:
+    - "censys-scanner"
+    - "shodan"
+    - "shadowserver"

@@ -1,0 +1,22 @@
+# configs/evaluation.yaml
+
+sensitivity_analysis:
+  perturbation_factors: [0.7, 0.8, 1.2, 1.3]
+  groups_to_test:
+    - direct_pivots
+    - topology
+    - temporal
+    - negative
+    - similarity
+
+manual_review:
+  sample_size_per_bucket: 20
+
+ablation_study:
+  groups:
+    full_v4: []
+    no_non_ip_pivots: ["direct_pivots"]
+    no_topology: ["topology"]
+    no_temporal: ["temporal"]
+    no_negative: ["negative"]
+    no_banner_similarity: ["similarity"]

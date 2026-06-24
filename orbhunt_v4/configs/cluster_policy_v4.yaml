@@ -1,0 +1,20 @@
+# configs/cluster_policy_v4.yaml
+
+cluster_key_priority:
+  - campaign_name
+  - infrastructure_family
+  - source_id_source_name
+
+cluster_type_rules:
+  campaign_confirmed_orb:
+    label_tier_any:
+      - orb_confirmed
+  campaign_proxy_relay:
+    notes_keywords:
+      - proxy router c2
+      - router proxy c2
+      - covert relay
+  domain_family_cluster:
+    min_registered_domain_count: 3
+  cert_family_cluster:
+    min_cert_count: 1

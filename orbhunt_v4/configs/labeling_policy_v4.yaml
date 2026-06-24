@@ -1,0 +1,33 @@
+# configs/labeling_policy_v4.yaml
+
+label_policy:
+  tiers:
+    - orb_confirmed
+    - edge_relay_or_proxy_abuse
+    - botnet_c2_or_iot_c2
+    - candidate_seed_only
+    - exclude
+
+  adoption_rules:
+    primary_source_keywords:
+      - "orb"
+      - "covert relay network"
+      - "operational relay network"
+      - "compromised edge-device relay"
+      - "proxy botnet"
+      - "backconnect infrastructure"
+    multi_source_threshold: 2
+    trusted_partner_sources:
+      - "shadowserver"
+      - "cert"
+      - "sinkhole"
+      - "honeypot"
+
+  exclusion_rules:
+    blocked_asns:
+      - "tor_exit"
+      - "cdn"
+      - "vpn"
+      - "cloud"
+    minimum_time_window_required: true
+    allow_uncorroborated_single_feed: false

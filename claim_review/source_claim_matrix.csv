@@ -1,0 +1,4 @@
+claim_id,source_id,indicator_value,claim_text,resolution,verified_by_censys
+c_001,lumen_2023,198.51.100.42,Active ORB router node,confirmed,true
+c_002,mandiant_apt_report,203.0.113.88,Covert proxy relay port 443,confirmed,true
+c_003,misp_feed_01,192.0.2.1,Suspected C2 relay,unresolved,false

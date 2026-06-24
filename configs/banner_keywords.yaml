@@ -1,0 +1,69 @@
+banner_keywords:
+  router:
+    - router
+    - netgear
+    - linksys
+    - mikrotik
+    - d-link
+    - tp-link
+    - asus
+    - openwrt
+    - broadcom
+  firewall:
+    - firewall
+    - pfsense
+    - iptables
+    - firewalld
+    - checkpoint
+    - palo alto
+    - fortigate
+  vpn:
+    - openvpn
+    - ipsec
+    - strongswan
+    - wireguard
+    - fortigate
+    - fortinet
+    - sophos
+    - sonicwall
+    - pulse secure
+  dvr:
+    - dvr
+    - dahua
+  nvr:
+    - nvr
+    - hikvision
+  nas:
+    - nas
+    - synology
+    - qnap
+  webcam:
+    - webcam
+  ip_camera:
+    - camera
+    - ip camera
+  proxy:
+    - squid
+    - tinyproxy
+    - dante
+    - 3proxy
+  socks:
+    - socks
+    - socks5
+    - socks4
+    - shadowsocks
+  embedded_http:
+    - busybox
+    - embedded
+    - micro-httpd
+    - goahead
+    - rompager
+    - realtek
+  upnp:
+    - upnp
+    - miniupnp
+  telnet:
+    - telnet
+  ssh_management:
+    - dropbear
+    - openssh

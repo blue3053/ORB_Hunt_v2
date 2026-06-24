@@ -1,0 +1,32 @@
+# configs/scoring_weights_common_v4.yaml
+
+direct_pivots:
+  cti_cert_exact_match: 45
+  cti_fqdn_exact_match: 38
+  cti_registered_domain_match: 30
+  cti_domain_pattern_match: 24
+  cti_favicon_match: 28
+  cti_jarm_match: 22
+  cti_http_banner_match: 20
+  cti_rare_port_protocol_match: 12
+
+topology:
+  is_soho_or_iot: 18
+  is_residential_or_broadband_asn: 14
+  has_proxy_like_banner: 20
+  has_router_or_vpn_or_nas_hint: 16
+  has_tls_on_non_standard_port: 12
+
+temporal:
+  still_observable_after_publication: 10
+  reobserved_within_30d: 15
+  reobserved_within_60d: 20
+
+negative:
+  is_cloud_or_cdn_asn: -25
+  is_known_vpn: -30
+  is_tor_exit: -35
+  is_reserved_or_test_ip: exclude
+
+similarity:
+  banner_similarity_multiplier: 20

@@ -1,0 +1,22 @@
+feature_name,type,description
+is_residential_or_broadband_asn,boolean,True if ASN is classified as a residential or broadband provider
+is_cloud_or_cdn_asn,boolean,True if ASN is classified as a cloud or CDN provider
+is_tor_exit,boolean,True if IP is a known Tor exit node
+is_known_vpn,boolean,True if IP belongs to a known VPN provider
+has_router_banner,boolean,True if service banner indicates a router or SOHO device
+has_vpn_banner,boolean,True if service banner matches common VPN gateways (e.g. OpenVPN)
+has_iot_banner,boolean,True if banner hints at IP camera DVR NVR or other IoT devices
+has_proxy_banner,boolean,True if service banner indicates proxy protocols (SOCKS HTTP CONNECT)
+has_eol_device_hint,boolean,True if device or banner contains signatures of end-of-life devices
+has_high_port_tls,boolean,True if TLS is running on a port higher than 1024 (unusual)
+jarm_seen_in_positive,boolean,True if the JARM matches one in the positive labels dataset
+cert_validity_days,float,Validity duration of the TLS certificate in days
+cert_validity_le_30d,boolean,True if the TLS certificate validity is 30 days or less
+cert_self_signed,boolean,True if the TLS certificate is self-signed
+cert_reused_across_asns,boolean,True if the same certificate fingerprint is observed in multiple different ASNs
+cert_seen_in_positive,boolean,True if the certificate fingerprint is present in the positive set
+banner_similarity_to_positive,float,Maximum cosine or token overlap similarity to banners in the positive set
+same_asn_as_positive,boolean,True if candidate is in the same ASN as any positive seed
+same_jarm_as_positive,boolean,True if candidate has the same JARM as any positive seed
+same_cert_as_positive,boolean,True if candidate has the same certificate fingerprint as any positive seed
+reobserved_within_15d,boolean,True if observed repeatedly within 15 days around the target date

@@ -1,0 +1,38 @@
+scoring:
+  thresholds:
+    high_confidence: 75.0
+    medium_confidence: 45.0
+    low_confidence: 20.0
+
+  weights:
+    # ASN and network context
+    is_residential_or_broadband_asn: 15.0
+    is_cloud_or_cdn_asn: -20.0
+    is_tor_exit: -30.0
+    is_known_vpn: -20.0
+
+    # Device/banner exposure
+    has_router_banner: 20.0
+    has_vpn_banner: 10.0
+    has_iot_banner: 15.0
+    has_proxy_banner: 25.0
+    has_eol_device_hint: 10.0
+    has_high_port_tls: 15.0
+
+    # TLS/certificate behavior
+    jarm_seen_in_positive: 25.0
+    cert_validity_le_30d: 15.0
+    cert_self_signed: 10.0
+    cert_reused_across_asns: 20.0
+    cert_seen_in_positive: 35.0
+
+    # Similarity
+    banner_similarity_weight_multiplier: 20.0  # similarity_score * multiplier
+    
+    # Proximity
+    same_asn_as_positive: 10.0
+    same_jarm_as_positive: 15.0
+    same_cert_as_positive: 30.0
+
+    # Temporal
+    reobserved_within_15d: 15.0

@@ -1,0 +1,10 @@
+# configs/query_templates_v4.yaml
+
+cert_sha256: 'services.tls.certificates.leaf_data.fingerprint: "{value}"'
+fqdn: 'names: "{value}"'
+registered_domain: 'names: "*.{value}"'
+domain_pattern: 'names: "{value}"'
+jarm: 'services.jarm.fingerprint: "{value}"'
+port_protocol: 'services.port: {port} and services.transport_protocol: "{proto}"'
+# Note: Censys 2.0 uses 'services.tls.certificates.leaf_data.fingerprint' etc.
+# We will use standard Censys Search 2.0 schema as in design.

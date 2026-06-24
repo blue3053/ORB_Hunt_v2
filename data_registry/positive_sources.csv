@@ -1,0 +1,11 @@
+source_id,source_name,source_type,licensing,confidence_default,notes
+lumen_2023,Lumen Black Lotus Labs ORB Report,report,public_osint,0.95,Source report for ORB networks
+misp_feed_01,MISP Shared C2 Indicators,misp,restricted_sharing,0.80,Collaborative C2 feed
+shadowserver_iot,Shadowserver IoT Botnet Feeds,feed,research_use,0.85,Infected SOHO/IoT monitoring
+mandiant_apt_report,Mandiant APT Operational Relay,report,commercial,0.90,APT proxy network indicators
+orb_hunt_project,ORB_Hunt Project CTI,report,public_osint,1.00,Indicators collected by the ORB_Hunt project
+fbi_pdf,FBI IC3 Flax Typhoon,pdf,public_osint,0.90,FBI Joint Cybersecurity Advisory
+sekoia_html,Sekoia PolarEdge Blog,html,public_osint,0.85,Sekoia PolarEdge blog post HTML
+cisa_volt_typhoon,CISA Volt Typhoon Joint Advisory,csv,public_osint,0.95,PRC Volt Typhoon SOHO Proxy IOCs
+lumen_raptor_train,Lumen Black Lotus Labs Raptor Train,csv,public_osint,0.95,Flax Typhoon Raptor Train IoT Botnet C2s
+mstic_flax_typhoon,Microsoft Flax Typhoon Infrastructure,csv,public_osint,0.90,Active VPN and Web Shell C2 nodes

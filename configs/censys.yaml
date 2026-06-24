@@ -1,0 +1,19 @@
+censys:
+  api_url: "https://search.censys.io/api"
+  timeout_seconds: 30
+  max_retries: 5
+  backoff_factor: 2.0
+  rate_limit_per_second: 5
+  
+  historical_matching:
+    default_window_days_before: 7
+    default_window_days_after: 7
+    publication_fallback_days_before: 30
+    publication_fallback_days_after: 7
+
+  adaptive_pivoting:
+    max_candidates_per_pivot: 1000
+    expected_signal_types:
+      - same_cert
+      - same_jarm
+      - same_banner

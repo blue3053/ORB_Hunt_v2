@@ -1,0 +1,31 @@
+sources:
+  - id: "lumen_2023"
+    name: "Lumen Black Lotus Labs"
+    path: "data/raw/lumen_indicators.csv"
+    confidence: 0.95
+    license_or_terms: "public_osint"
+    raw_ip_publishable: false
+  - id: "misp_feed"
+    name: "MISP Shared Feed"
+    path: "data/raw/misp_indicators.csv"
+    confidence: 0.80
+    license_or_terms: "tlp_amber"
+    raw_ip_publishable: false
+  - id: "shadowserver"
+    name: "Shadowserver IoT Botnet"
+    path: "data/raw/shadowserver_indicators.csv"
+    confidence: 0.85
+    license_or_terms: "research_use"
+    raw_ip_publishable: false
+  - id: "mandiant_apt_report"
+    name: "Mandiant APT Operational Relay"
+    path: "data/raw/mandiant_apt_report.csv"
+    confidence: 0.90
+    license_or_terms: "commercial"
+    raw_ip_publishable: false
+  - id: "orb_hunt_project"
+    name: "ORB_Hunt Project CTI"
+    path: "data/raw/orb_hunt_project_indicators.csv"
+    confidence: 1.00
+    license_or_terms: "public_osint"
+    raw_ip_publishable: false
